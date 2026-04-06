@@ -1,0 +1,5 @@
+{
+  "name": "EcoCenter: Global Data Center Efficiency Dashboard",
+  "description": "A comprehensive mechanical engineering sandbox for monitoring and simulating data center efficiency (PUE, WUE, CUE) across global facilities.",
+  "requestFramePermissions": []
+}
